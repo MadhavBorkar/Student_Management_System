@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  overflow-x: auto;
+}
+
+#searchInput {
+  width: 500px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #480b0b;
+  outline: none;
+  transition: border 0.3s;
+}
+
+#searchInput:focus {
+  border-color: #6a11cb;
+}
+
+#searchButton {
+  padding: 10px 18px;
+  margin-left: 8px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#searchButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+.btn-container {
+  margin: 20px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn-container button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  background: #f1f1f1;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-container button:hover {
+  background: #2575fc;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.table {
+  width: 100%;
+  min-width: 900px; 
+  border-collapse: collapse;
+  margin-top: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table thead {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  color: white;
+}
+
+.table th,
+.table td {
+  padding: 14px 12px;
+  text-align: center;
+  white-space: nowrap; 
+}
+
+.table th {
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.table tbody tr {
+  transition: background 0.25s ease;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.table tbody tr:hover {
+  background-color: #eef3ff;
+}
+
+.table img {
+  width: 25px;
+  margin-right: 10px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #2575fc;
+}
+
+@media (max-width: 1024px) {
+  .table {
+      min-width: 800px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  body {
+      padding: 10px;
+  }
+
+  .container {
+      padding: 15px;
+  }
+
+  #searchInput,
+  #searchButton {
+      width: 100%;
+      margin: 5px 0;
+  }
+
+  .btn-container {
+      flex-direction: column;
+  }
+
+  .btn-container button {
+      width: 100%;
+  }
+
+  .table {
+      min-width: 700px; 
+  }
+}
